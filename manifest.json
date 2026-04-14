@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Workspace Manager",
+  "version": "1.2",
+  "description": "Manage your browser workspaces, tabs, and sessions locally.",
+  "action": {
+    "default_title": "Workspace Manager",
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "storage",
+    "tabs",
+    "windows"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: chrome:;"
+  }
+}
